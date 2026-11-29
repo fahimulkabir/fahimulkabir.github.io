@@ -1,6 +1,6 @@
 ---
 title: Making Brain-Computer Interfaces More Secure
-authors: Md Fahimul Kabir Chowdhury, Gahangir Hossain
+authors: Md Fahimul Kabir Chowdhury and Gahangir Hossain
 venue: IEEE World AI IoT Congress (AIIoT)
 year: 2026
 link: https://ieeexplore.ieee.org/abstract/document/11569597/
